@@ -1,0 +1,8 @@
+.venv
+__pycache__
+.pytest_cache
+data/runtime
+.env
+.git
+ASA Case Study*.pdf
+WhatsApp Image*

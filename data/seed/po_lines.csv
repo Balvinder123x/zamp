@@ -1,0 +1,17 @@
+po_number,line_no,description,hsn,qty,unit,unit_price,gst_rate
+PO-4501,1,A4 Copier Paper 80 GSM (500 sheets/ream),4802,200,Ream,245.00,18
+PO-4501,2,Ballpoint Pens Blue (Box of 50),9608,50,Box,180.00,18
+PO-4501,3,Heavy Duty Stapler 24/6,8472,20,Nos,450.00,18
+PO-4502,1,Dell Latitude 5450 Laptop (i5 16GB 512GB SSD),8471,20,Nos,62500.00,18
+PO-4502,2,Laptop Backpack 15.6 inch,4202,20,Nos,1200.00,18
+PO-4503,1,Housekeeping Services - HQ (monthly),998533,12,Month,185000.00,18
+PO-4503,2,Pest Control Services (monthly),998531,12,Month,12000.00,18
+PO-4504,1,Corrugated Box 5-Ply 18x12x12 inch,4819,5000,Nos,38.50,18
+PO-4504,2,BOPP Packing Tape 48mm x 65m,3919,600,Roll,42.00,18
+PO-4505,1,Flex Banner Printing 10x4 ft,4911,40,Nos,1450.00,18
+PO-4505,2,Roll-up Standee 6x3 ft with stand,4911,15,Nos,2100.00,18
+PO-4506,1,FTL Freight Bengaluru to Chennai (32 ft MXL),996511,6,Trip,42000.00,12
+PO-4506,2,Loading and Unloading Charges,996719,6,Trip,2500.00,12
+PO-4507,1,LED Panel Light 2x2 ft 36W,9405,120,Nos,1150.00,18
+PO-4508,1,Employee Lunch Catering (per plate),996334,2400,Plate,95.00,5
+PO-4510,1,Visiting Cards 350 GSM matte (box of 100),4911,60,Box,350.00,18

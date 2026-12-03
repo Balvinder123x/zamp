@@ -1,0 +1,112 @@
+[
+  {
+    "id": "happy",
+    "file": "01_sharma_SOS-2026-1142.pdf",
+    "title": "Clean invoice, exact 3-way match",
+    "vendor": "Sharma Office Supplies",
+    "tag": "Happy path",
+    "expected": "APPROVED",
+    "story": "Text PDF quoting PO-4501. Three lines match PO price and quantity, goods receipt GRN-7001 confirms delivery, CGST+SGST is correct for an intra-state supply.",
+    "watch": "Every stage passes; invoice is posted to the ledger and a payment is scheduled to the bank account on file."
+  },
+  {
+    "id": "split-ok",
+    "file": "02_technova_TN-26-27-1046_partial.pdf",
+    "title": "Split PO — legitimate final partial",
+    "vendor": "TechNova Systems",
+    "tag": "Variant",
+    "expected": "APPROVED",
+    "story": "PO-4502 ordered 20 laptops; 12 were billed in October (TN/26-27/0981). This invoice bills the remaining 8.",
+    "watch": "Quantity check accounts for earlier billing: 12 + 8 = 20 of 20. Splitting a PO across invoices is normal and is approved."
+  },
+  {
+    "id": "split-over",
+    "file": "03_technova_TN-26-27-1047_overbilled.pdf",
+    "title": "Split PO — cumulative over-billing",
+    "vendor": "TechNova Systems",
+    "tag": "Edge case",
+    "expected": "ON_HOLD",
+    "story": "Looks fine in isolation (10 laptops < 20 on the PO), but the PO has already been billed. Only a process that tracks consumption across invoices catches it.",
+    "watch": "Held for Procurement with the exact over-billed quantity and the earlier invoices that consumed the PO; 3-way match also fails against the GRN."
+  },
+  {
+    "id": "duplicate",
+    "file": "04_greenleaf_GLF-2026-457_resent.pdf",
+    "title": "Disguised duplicate (re-sent with new number format)",
+    "vendor": "GreenLeaf Facility Services",
+    "tag": "Edge case",
+    "expected": "REJECTED",
+    "story": "October housekeeping bill re-sent as a 'payment reminder' — number reformatted GLF/2026/0457 → GLF-2026-457, different layout and file. It was already paid on 10 Nov.",
+    "watch": "Multi-signal duplicate score (normalised number + amount + service period + date). Rejected with a drafted reply quoting the original payment."
+  },
+  {
+    "id": "recurring",
+    "file": "05_greenleaf_GLF-2026-0502_november.pdf",
+    "title": "Recurring bill — same amount, NOT a duplicate",
+    "vendor": "GreenLeaf Facility Services",
+    "tag": "Variant",
+    "expected": "APPROVED",
+    "story": "Same vendor, same ₹2,32,460 every month. A naive 'same vendor + same amount' rule would block it.",
+    "watch": "Different service period is negative evidence — duplicate score stays low and the invoice is approved."
+  },
+  {
+    "id": "bank-fraud",
+    "file": "06_apex_APX-2026-27-1186_bank_change.pdf",
+    "title": "Perfect match, but bank details changed",
+    "vendor": "Apex Industrial Packaging",
+    "tag": "Edge case",
+    "expected": "ON_HOLD",
+    "story": "Matches PO-4504 and its goods receipt exactly — and asks for payment to a new account. This is the business-email-compromise pattern that costs companies the most.",
+    "watch": "Everything passes except the bank check, which blocks payment and routes to Treasury. The next steps say to call the number on file, not the one on the invoice."
+  },
+  {
+    "id": "scanned",
+    "file": "07_kaveri_KPS-112_scanned_no_po.pdf",
+    "title": "Scanned bill, no PO number, GST-inclusive",
+    "vendor": "Kaveri Print & Signage",
+    "tag": "Edge case",
+    "expected": "APPROVED",
+    "story": "Image-only scan, slightly rotated and noisy. Prices include 18% GST and no PO is quoted; the vendor has two open POs.",
+    "watch": "Deskew + OCR, GSTIN repaired by checksum, total confirmed by the amount in words, tax back-calculated, PO inferred by line similarity, prices compared ex-GST."
+  },
+  {
+    "id": "variance",
+    "file": "08_bluestone_BLS-1123-26_price_variance.pdf",
+    "title": "Close but not exact — price +1.19%",
+    "vendor": "Bluestone Logistics",
+    "tag": "Variant",
+    "expected": "APPROVED",
+    "story": "Freight rate revised from ₹42,000 to ₹42,500 per trip; PO quoted as 'Your Order Ref: 4506'.",
+    "watch": "Implied PO resolved; +1.19% is inside the 2% tolerance so it is approved with a recorded variance. Tighten the tolerance to 1% on the Policy page and re-run: it holds."
+  },
+  {
+    "id": "missing",
+    "file": "09_meridian_missing_invoice_number.pdf",
+    "title": "Missing invoice number and date",
+    "vendor": "Meridian Catering",
+    "tag": "Variant",
+    "expected": "REJECTED",
+    "story": "A 'bill' with no invoice number and no date — cannot be booked or claimed for GST credit.",
+    "watch": "Returned to vendor with a drafted email naming exactly what is missing and why."
+  },
+  {
+    "id": "blocked",
+    "file": "10_orion_ORE-2026-220_blocked_vendor.pdf",
+    "title": "Blocked vendor (GST cancelled)",
+    "vendor": "Orion Electricals",
+    "tag": "Variant",
+    "expected": "REJECTED",
+    "story": "Valid-looking invoice against a real PO, but the vendor's GST registration was cancelled and procurement blocked them.",
+    "watch": "Vendor status check rejects regardless of the match."
+  },
+  {
+    "id": "unknown",
+    "file": "11_quickfix_QF-0091_unknown_vendor.pdf",
+    "title": "Unknown vendor, no PO",
+    "vendor": "QuickFix Facility Solutions",
+    "tag": "Variant",
+    "expected": "REJECTED",
+    "story": "Someone engaged a vendor that was never onboarded.",
+    "watch": "Rejected and routed to Vendor Management — no payment to un-verified bank accounts."
+  }
+]

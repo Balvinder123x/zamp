@@ -1,0 +1,10 @@
+# One-click deploy: Render dashboard → New → Blueprint → point at this repo.
+services:
+  - type: web
+    name: ledgerly
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: ANTHROPIC_API_KEY   # optional — leave empty to use the local engine
+        sync: false

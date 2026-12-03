@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/runtime/
+
+# personal / confidential — never publish
+ASA Case Study*.pdf
+WhatsApp Image*

@@ -1,0 +1,10 @@
+po_number,vendor_id,po_date,status,requester,department,description
+PO-4501,V-1001,2026-10-20,OPEN,Ananya Rao,Administration,Office stationery - Q4 replenishment
+PO-4502,V-1002,2026-10-05,OPEN,Rahul Mehta,IT,Laptops for new store managers
+PO-4503,V-1003,2026-09-01,OPEN,Kiran Shetty,Facilities,Annual housekeeping contract Sep 2026 - Aug 2027 (HQ)
+PO-4504,V-1004,2026-10-12,OPEN,Vikram Iyer,Warehouse Ops,Packaging material - festive season
+PO-4505,V-1005,2026-11-02,OPEN,Neha Kapoor,Marketing,In-store promotional printing - winter sale
+PO-4506,V-1006,2026-11-01,OPEN,Arjun Nair,Supply Chain,Inter-city freight - November 2026
+PO-4507,V-1007,2026-08-14,OPEN,Suresh Babu,Projects,Electrical fittings - store refit
+PO-4508,V-1008,2026-11-01,OPEN,Ananya Rao,Administration,Cafeteria catering - November 2026
+PO-4510,V-1005,2026-11-10,OPEN,Divya Menon,HR,Visiting cards - new hires

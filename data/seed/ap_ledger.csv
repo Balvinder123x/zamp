@@ -1,0 +1,4 @@
+ledger_id,vendor_id,invoice_number,invoice_date,po_number,taxable_amount,tax_amount,total_amount,status,posted_at,service_period
+LED-0001,V-1002,TN/26-27/0981,2026-10-27,PO-4502,764400.00,137592.00,901992.00,PAID,2026-10-29,
+LED-0002,V-1003,GLF/2026/0398,2026-10-03,PO-4503,197000.00,35460.00,232460.00,PAID,2026-10-06,September 2026
+LED-0003,V-1003,GLF/2026/0457,2026-11-03,PO-4503,197000.00,35460.00,232460.00,PAID,2026-11-10,October 2026

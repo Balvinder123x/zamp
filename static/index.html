@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ledgerly — AP Invoice Automation</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%233451d1'/><text x='16' y='22' font-family='Arial' font-weight='700' font-size='17' fill='white' text-anchor='middle'>L</text></svg>">
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">L</div>
+        <div><div class="brand-name">Ledgerly</div><div class="brand-sub">Invoice → decision, explained</div></div>
+      </div>
+      <nav class="nav" id="nav"></nav>
+      <div class="sidebar-foot" id="engine-status">Connecting…</div>
+    </aside>
+    <main class="main">
+      <div class="topbar">
+        <div class="crumbs" id="crumbs"></div>
+        <div class="spacer"></div>
+        <a class="btn primary" href="#/process" id="cta-process">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+          Process invoice
+        </a>
+      </div>
+      <div class="content" id="view"></div>
+    </main>
+  </div>
+  <div class="toast-wrap" id="toasts"></div>
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

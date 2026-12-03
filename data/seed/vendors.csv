@@ -1,0 +1,9 @@
+vendor_id,legal_name,gstin,state_code,status,status_reason,bank_name,account_name,bank_account,ifsc,payment_terms_days,email,phone,category
+V-1001,Sharma Office Supplies Pvt. Ltd.,29AAKCS7314M1ZQ,29,ACTIVE,,HDFC Bank,Sharma Office Supplies Pvt Ltd,50200012345678,HDFC0001234,30,accounts@sharmaoffice.example.in,+91 80 4112 7788,Stationery
+V-1002,TechNova Systems Pvt. Ltd.,27AADCT5582P1ZK,27,ACTIVE,,ICICI Bank,TechNova Systems Pvt Ltd,001405008812,ICIC0000014,45,billing@technova.example.in,+91 22 6623 4100,IT Hardware
+V-1003,GreenLeaf Facility Services LLP,29AAJFG2291Q1ZN,29,ACTIVE,,Axis Bank,GreenLeaf Facility Services LLP,917020045566123,UTIB0000009,15,finance@greenleaf.example.in,+91 80 2556 9012,Facilities
+V-1004,Apex Industrial Packaging Pvt. Ltd.,33AAGCA6640R1ZA,33,ACTIVE,,State Bank of India,Apex Industrial Packaging Pvt Ltd,38291045573,SBIN0000817,30,ar@apexpack.example.in,+91 44 2815 3300,Packaging
+V-1005,Kaveri Print & Signage,29BQXPK4417L1Z0,29,ACTIVE,,Canara Bank,Kaveri Print and Signage,0412101034567,CNRB0000412,15,kaveriprints@example.in,+91 98450 22113,Marketing Print
+V-1006,Bluestone Logistics Pvt. Ltd.,29AAFCB9025H1ZJ,29,ACTIVE,,Kotak Mahindra Bank,Bluestone Logistics Pvt Ltd,7512334890,KKBK0000431,30,billing@bluestone.example.in,+91 80 4090 6655,Logistics
+V-1007,Orion Electricals,29AARFO3318D1Z4,29,BLOCKED,GST registration cancelled on 2026-09-30 - compliance hold (no input tax credit),Bank of Baroda,Orion Electricals,04650200001234,BARB0JAYANA,30,orion.elec@example.in,+91 80 2663 1209,Electrical
+V-1008,Meridian Catering Co.,29AAHCM1176E1ZG,29,ACTIVE,,HDFC Bank,Meridian Catering Co,50200098761234,HDFC0000523,7,accounts@meridiancatering.example.in,+91 80 4321 0098,Cafeteria
